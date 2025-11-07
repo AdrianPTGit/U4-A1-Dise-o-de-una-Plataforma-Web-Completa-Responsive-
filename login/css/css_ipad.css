@@ -1,0 +1,285 @@
+@font-face {
+    font-family: 'sourcesanspro';
+    font-style: normal;
+    font-weight: 700;
+    font-display: block;
+    src: url(https://design.penpot.app/fonts/sourcesanspro-bold.woff) format('woff');
+}
+
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+    min-width: 100%;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100vw;
+    min-height: 100vh;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.text-node {
+    background-clip: text !important;
+    -webkit-background-clip: text !important;
+}
+
+/* Login */
+.login-1301488b3c7f {
+    position: absolute;
+    left: 368px;
+    top: 1038px;
+    height: 58px;
+}
+
+.login-1301488b3c7f .root-0 {
+
+
+    display: flex;
+    white-space: break-spaces;
+    align-items: flex-start;
+}
+
+.login-1301488b3c7f .root-0-paragraph-set-0 {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: inherit;
+
+    margin-right: 1px;
+    vertical-align: top;
+}
+
+.login-1301488b3c7f .root-0-paragraph-set-0-paragraph-0 {
+    font-size: 0;
+    line-height: 1.2;
+    margin: 0;
+    text-align: left;
+}
+
+.login-1301488b3c7f .root-0-paragraph-set-0-paragraph-0-text-0 {
+    color: rgba(0, 0, 0, 1);
+    text-transform: none;
+
+    line-break: auto;
+    overflow-wrap: initial;
+    white-space: pre;
+    font-size: 48px;
+    text-rendering: geometricPrecision;
+    caret-color: rgba(0, 0, 0, 1);
+    text-decoration: none;
+    letter-spacing: 0px;
+    font-family: "sourcesanspro";
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* Rectangle */
+.rectangle-1301488b3c7e {
+    position: absolute;
+    left: 331px;
+    top: 1027px;
+    width: 197px;
+    height: 70px;
+    background: #e3bb21FF;
+}
+
+/* Password: */
+.password-12fddfba5ece {
+    position: absolute;
+    left: 137px;
+    top: 792px;
+    width: 269px;
+    height: 63px;
+}
+
+.password-12fddfba5ece .root-0 {
+
+
+    display: flex;
+    white-space: break-spaces;
+    align-items: flex-start;
+}
+
+.password-12fddfba5ece .root-0-paragraph-set-0 {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: inherit;
+    min-width: 100%;
+    margin-right: 1px;
+    vertical-align: top;
+}
+
+.password-12fddfba5ece .root-0-paragraph-set-0-paragraph-0 {
+    font-size: 0;
+    line-height: 1.2;
+    margin: 0;
+    text-align: left;
+}
+
+.password-12fddfba5ece .root-0-paragraph-set-0-paragraph-0-text-0 {
+    color: rgba(0, 0, 0, 1);
+    text-transform: none;
+
+    line-break: auto;
+    overflow-wrap: initial;
+    white-space: break-spaces;
+    font-size: 36px;
+    text-rendering: geometricPrecision;
+    caret-color: rgba(0, 0, 0, 1);
+    text-decoration: none;
+    letter-spacing: 0px;
+    font-family: "sourcesanspro";
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* Usuario: */
+.usuario-12fddfba5ecd {
+    position: absolute;
+    left: 137px;
+    top: 564px;
+    width: 269px;
+    height: 63px;
+}
+
+.usuario-12fddfba5ecd .root-0 {
+
+
+    display: flex;
+    white-space: break-spaces;
+    align-items: flex-start;
+}
+
+.usuario-12fddfba5ecd .root-0-paragraph-set-0 {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: inherit;
+    min-width: 100%;
+    margin-right: 1px;
+    vertical-align: top;
+}
+
+.usuario-12fddfba5ecd .root-0-paragraph-set-0-paragraph-0 {
+    font-size: 0;
+    line-height: 1.2;
+    margin: 0;
+    text-align: left;
+}
+
+.usuario-12fddfba5ecd .root-0-paragraph-set-0-paragraph-0-text-0 {
+    color: rgba(0, 0, 0, 1);
+    text-transform: none;
+
+    line-break: auto;
+    overflow-wrap: initial;
+    white-space: break-spaces;
+    font-size: 36px;
+    text-rendering: geometricPrecision;
+    caret-color: rgba(0, 0, 0, 1);
+    text-decoration: none;
+    letter-spacing: 0px;
+    font-family: "sourcesanspro";
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* logo */
+.logo-12fddfba5ecc {
+    position: absolute;
+    left: 338px;
+    top: 246px;
+    height: 58px;
+}
+
+.logo-12fddfba5ecc .root-0 {
+
+
+    display: flex;
+    white-space: break-spaces;
+    align-items: flex-start;
+}
+
+.logo-12fddfba5ecc .root-0-paragraph-set-0 {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: inherit;
+
+    margin-right: 1px;
+    vertical-align: top;
+}
+
+.logo-12fddfba5ecc .root-0-paragraph-set-0-paragraph-0 {
+    font-size: 0;
+    line-height: 1.2;
+    margin: 0;
+    text-align: left;
+}
+
+.logo-12fddfba5ecc .root-0-paragraph-set-0-paragraph-0-text-0 {
+    color: rgba(255, 255, 255, 1);
+    text-transform: none;
+
+    line-break: auto;
+    overflow-wrap: initial;
+    white-space: pre;
+    font-size: 48px;
+    text-rendering: geometricPrecision;
+    caret-color: rgba(255, 255, 255, 1);
+    text-decoration: none;
+    letter-spacing: 0px;
+    font-family: "sourcesanspro";
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* Logo */
+.logo-12fddfba5ecb {
+    position: absolute;
+    left: 137px;
+    top: 875px;
+    width: 574px;
+    height: 121px;
+    background: #f8f9ffFF;
+    border: 2px solid #000000FF;
+    border-start-start-radius: 10px;
+    border-start-end-radius: 10px;
+    border-end-start-radius: 10px;
+    border-end-end-radius: 10px;
+}
+
+/* campo_Usuario */
+.campo-usua-12fddfba5eca {
+    position: absolute;
+    left: 137px;
+    top: 649px;
+    width: 574px;
+    height: 121px;
+    background: #f8f9ffFF;
+    border: 2px solid #000000FF;
+    border-start-start-radius: 10px;
+    border-start-end-radius: 10px;
+    border-end-start-radius: 10px;
+    border-end-end-radius: 10px;
+}
+
+/* Campo_password */
+.campopass-12fddfba5ec9 {
+    position: absolute;
+    left: 178px;
+    top: 83px;
+    width: 487px;
+    height: 387px;
+    background: #0441f7FF;
+    border: 4px solid #0441f7FF;
+    border-start-start-radius: 5px;
+    border-start-end-radius: 5px;
+    border-end-start-radius: 5px;
+    border-end-end-radius: 5px;
+}
