@@ -1,0 +1,820 @@
+@font-face {
+    font-family: 'sourcesanspro';
+    font-style: normal;
+    font-weight: 700;
+    font-display: block;
+    src: url(https://design.penpot.app/fonts/sourcesanspro-bold.woff) format('woff');
+}
+
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+    min-width: 100%;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100vw;
+    min-height: 100vh;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.text-node {
+    background-clip: text !important;
+    -webkit-background-clip: text !important;
+}
+
+/* Web HD LOGIN */
+.web-h-d-l-o-g-1bc9755d6a8d {
+    position: relative;
+    width: 1920px;
+    height: 1080px;
+    background: #FFFFFFFF;
+    overflow: hidden;
+    z-index: 0;
+}
+
+/* Group */
+.group-1bca68113a83 {
+    position: absolute;
+    left: -2px;
+    top: 0px;
+    width: 2943px;
+    height: 1076px;
+}
+
+/* Registrar */
+.registrar-1bc9e3d9ffbb {
+    position: absolute;
+    left: 912px;
+    top: 897px;
+    height: 58px;
+}
+
+.registrar-1bc9e3d9ffbb .root-0 {
+
+
+    display: flex;
+    white-space: break-spaces;
+    align-items: flex-start;
+}
+
+.registrar-1bc9e3d9ffbb .root-0-paragraph-set-0 {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: inherit;
+
+    margin-right: 1px;
+    vertical-align: top;
+}
+
+.registrar-1bc9e3d9ffbb .root-0-paragraph-set-0-paragraph-0 {
+    font-size: 0;
+    line-height: 1.2;
+    margin: 0;
+    text-align: left;
+}
+
+.registrar-1bc9e3d9ffbb .root-0-paragraph-set-0-paragraph-0-text-0 {
+    color: rgba(0, 0, 0, 1);
+    text-transform: none;
+
+    line-break: auto;
+    overflow-wrap: initial;
+    white-space: pre;
+    font-size: 48px;
+    text-rendering: geometricPrecision;
+    caret-color: rgba(0, 0, 0, 1);
+    text-decoration: none;
+    letter-spacing: 0px;
+    font-family: "sourcesanspro";
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* Rectangle */
+.rectangle-1bc9e3d9ffba {
+    position: absolute;
+    left: 845px;
+    top: 880px;
+    width: 319px;
+    height: 97px;
+    background: #e3bb21FF;
+}
+
+/* Programador */
+.programado-1bc9d3f2c0c1 {
+    position: absolute;
+    left: 1174px;
+    top: 624px;
+    width: 207px;
+    height: 37px;
+}
+
+.programado-1bc9d3f2c0c1 .root-0 {
+
+
+    display: flex;
+    white-space: break-spaces;
+    align-items: flex-start;
+}
+
+.programado-1bc9d3f2c0c1 .root-0-paragraph-set-0 {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: inherit;
+    min-width: 100%;
+    margin-right: 1px;
+    vertical-align: top;
+}
+
+.programado-1bc9d3f2c0c1 .root-0-paragraph-set-0-paragraph-0 {
+    font-size: 0;
+    line-height: 1.2;
+    margin: 0;
+    text-align: left;
+}
+
+.programado-1bc9d3f2c0c1 .root-0-paragraph-set-0-paragraph-0-text-0 {
+    color: rgba(0, 0, 0, 1);
+    text-transform: none;
+
+    line-break: auto;
+    overflow-wrap: initial;
+    white-space: break-spaces;
+    font-size: 36px;
+    text-rendering: geometricPrecision;
+    caret-color: rgba(0, 0, 0, 1);
+    text-decoration: none;
+    letter-spacing: 0px;
+    font-family: "sourcesanspro";
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* Rectangle */
+.rectangle-1bc9d3f2c0c0 {
+    position: absolute;
+    left: 1091px;
+    top: 618px;
+    width: 65px;
+    height: 53px;
+    background: #e3bb21FF;
+    border: 2px solid #000000FF;
+    border-start-start-radius: 10px;
+    border-start-end-radius: 10px;
+    border-end-start-radius: 10px;
+    border-end-end-radius: 10px;
+}
+
+/* Artista */
+.artista-1bc9d3f2c0bf {
+    position: absolute;
+    left: 1174px;
+    top: 548px;
+    width: 207px;
+    height: 37px;
+}
+
+.artista-1bc9d3f2c0bf .root-0 {
+
+
+    display: flex;
+    white-space: break-spaces;
+    align-items: flex-start;
+}
+
+.artista-1bc9d3f2c0bf .root-0-paragraph-set-0 {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: inherit;
+    min-width: 100%;
+    margin-right: 1px;
+    vertical-align: top;
+}
+
+.artista-1bc9d3f2c0bf .root-0-paragraph-set-0-paragraph-0 {
+    font-size: 0;
+    line-height: 1.2;
+    margin: 0;
+    text-align: left;
+}
+
+.artista-1bc9d3f2c0bf .root-0-paragraph-set-0-paragraph-0-text-0 {
+    color: rgba(0, 0, 0, 1);
+    text-transform: none;
+
+    line-break: auto;
+    overflow-wrap: initial;
+    white-space: break-spaces;
+    font-size: 36px;
+    text-rendering: geometricPrecision;
+    caret-color: rgba(0, 0, 0, 1);
+    text-decoration: none;
+    letter-spacing: 0px;
+    font-family: "sourcesanspro";
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* Rectangle */
+.rectangle-1bc9d3f2c0be {
+    position: absolute;
+    left: 1091px;
+    top: 539px;
+    width: 65px;
+    height: 53px;
+    background: #ffffffFF;
+    border: 2px solid #000000FF;
+    border-start-start-radius: 10px;
+    border-start-end-radius: 10px;
+    border-end-start-radius: 10px;
+    border-end-end-radius: 10px;
+}
+
+/* Usuario */
+.usuario-1bc9d3f2c0bd {
+    position: absolute;
+    left: 1174px;
+    top: 469px;
+    width: 207px;
+    height: 37px;
+}
+
+.usuario-1bc9d3f2c0bd .root-0 {
+
+
+    display: flex;
+    white-space: break-spaces;
+    align-items: flex-start;
+}
+
+.usuario-1bc9d3f2c0bd .root-0-paragraph-set-0 {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: inherit;
+    min-width: 100%;
+    margin-right: 1px;
+    vertical-align: top;
+}
+
+.usuario-1bc9d3f2c0bd .root-0-paragraph-set-0-paragraph-0 {
+    font-size: 0;
+    line-height: 1.2;
+    margin: 0;
+    text-align: left;
+}
+
+.usuario-1bc9d3f2c0bd .root-0-paragraph-set-0-paragraph-0-text-0 {
+    color: rgba(0, 0, 0, 1);
+    text-transform: none;
+
+    line-break: auto;
+    overflow-wrap: initial;
+    white-space: break-spaces;
+    font-size: 36px;
+    text-rendering: geometricPrecision;
+    caret-color: rgba(0, 0, 0, 1);
+    text-decoration: none;
+    letter-spacing: 0px;
+    font-family: "sourcesanspro";
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* Rectangle */
+.rectangle-1bc9d3f2c0bc {
+    position: absolute;
+    left: 1091px;
+    top: 463px;
+    width: 65px;
+    height: 53px;
+    background: #ffffffFF;
+    border: 2px solid #000000FF;
+    border-start-start-radius: 10px;
+    border-start-end-radius: 10px;
+    border-end-start-radius: 10px;
+    border-end-end-radius: 10px;
+}
+
+/* Contraseña: */
+.contrasea-1bc9d3f2c0bb {
+    position: absolute;
+    left: 419px;
+    top: 636px;
+    width: 339px;
+    height: 60px;
+}
+
+.contrasea-1bc9d3f2c0bb .root-0 {
+
+
+    display: flex;
+    white-space: break-spaces;
+    align-items: flex-start;
+}
+
+.contrasea-1bc9d3f2c0bb .root-0-paragraph-set-0 {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: inherit;
+    min-width: 100%;
+    margin-right: 1px;
+    vertical-align: top;
+}
+
+.contrasea-1bc9d3f2c0bb .root-0-paragraph-set-0-paragraph-0 {
+    font-size: 0;
+    line-height: 1.2;
+    margin: 0;
+    text-align: left;
+}
+
+.contrasea-1bc9d3f2c0bb .root-0-paragraph-set-0-paragraph-0-text-0 {
+    color: rgba(0, 0, 0, 1);
+    text-transform: none;
+
+    line-break: auto;
+    overflow-wrap: initial;
+    white-space: break-spaces;
+    font-size: 24px;
+    text-rendering: geometricPrecision;
+    caret-color: rgba(0, 0, 0, 1);
+    text-decoration: none;
+    letter-spacing: 0px;
+    font-family: "sourcesanspro";
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* campo_Usuario */
+.campo-usua-1bc9d3f2c0ba {
+    position: absolute;
+    left: 419px;
+    top: 701px;
+    width: 564px;
+    height: 71px;
+    background: #f8f9ffFF;
+    border: 2px solid #000000FF;
+    border-start-start-radius: 10px;
+    border-start-end-radius: 10px;
+    border-end-start-radius: 10px;
+    border-end-end-radius: 10px;
+}
+
+/* Email: */
+.email-1bc9d3f2c0b9 {
+    position: absolute;
+    left: 420px;
+    top: 463px;
+    width: 339px;
+    height: 60px;
+}
+
+.email-1bc9d3f2c0b9 .root-0 {
+
+
+    display: flex;
+    white-space: break-spaces;
+    align-items: flex-start;
+}
+
+.email-1bc9d3f2c0b9 .root-0-paragraph-set-0 {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: inherit;
+    min-width: 100%;
+    margin-right: 1px;
+    vertical-align: top;
+}
+
+.email-1bc9d3f2c0b9 .root-0-paragraph-set-0-paragraph-0 {
+    font-size: 0;
+    line-height: 1.2;
+    margin: 0;
+    text-align: left;
+}
+
+.email-1bc9d3f2c0b9 .root-0-paragraph-set-0-paragraph-0-text-0 {
+    color: rgba(0, 0, 0, 1);
+    text-transform: none;
+
+    line-break: auto;
+    overflow-wrap: initial;
+    white-space: break-spaces;
+    font-size: 24px;
+    text-rendering: geometricPrecision;
+    caret-color: rgba(0, 0, 0, 1);
+    text-decoration: none;
+    letter-spacing: 0px;
+    font-family: "sourcesanspro";
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* campo_Usuario */
+.campo-usua-1bc9d3f2c0b8 {
+    position: absolute;
+    left: 420px;
+    top: 529px;
+    width: 564px;
+    height: 71px;
+    background: #f8f9ffFF;
+    border: 2px solid #000000FF;
+    border-start-start-radius: 10px;
+    border-start-end-radius: 10px;
+    border-end-start-radius: 10px;
+    border-end-end-radius: 10px;
+}
+
+/* Nombre: */
+.nombre-1bc9d3f2c0b7 {
+    position: absolute;
+    left: 420px;
+    top: 292px;
+    width: 339px;
+    height: 60px;
+}
+
+.nombre-1bc9d3f2c0b7 .root-0 {
+
+
+    display: flex;
+    white-space: break-spaces;
+    align-items: flex-start;
+}
+
+.nombre-1bc9d3f2c0b7 .root-0-paragraph-set-0 {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: inherit;
+    min-width: 100%;
+    margin-right: 1px;
+    vertical-align: top;
+}
+
+.nombre-1bc9d3f2c0b7 .root-0-paragraph-set-0-paragraph-0 {
+    font-size: 0;
+    line-height: 1.2;
+    margin: 0;
+    text-align: left;
+}
+
+.nombre-1bc9d3f2c0b7 .root-0-paragraph-set-0-paragraph-0-text-0 {
+    color: rgba(0, 0, 0, 1);
+    text-transform: none;
+
+    line-break: auto;
+    overflow-wrap: initial;
+    white-space: break-spaces;
+    font-size: 24px;
+    text-rendering: geometricPrecision;
+    caret-color: rgba(0, 0, 0, 1);
+    text-decoration: none;
+    letter-spacing: 0px;
+    font-family: "sourcesanspro";
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* campo_Usuario */
+.campo-usua-1bc9d3f2c0b6 {
+    position: absolute;
+    left: 420px;
+    top: 359px;
+    width: 564px;
+    height: 71px;
+    background: #f8f9ffFF;
+    border: 2px solid #000000FF;
+    border-start-start-radius: 10px;
+    border-start-end-radius: 10px;
+    border-end-start-radius: 10px;
+    border-end-end-radius: 10px;
+}
+
+/* Registro */
+.registro-1bc9d3f2c0b5 {
+    position: absolute;
+    left: 602px;
+    top: 154px;
+    width: 641px;
+    height: 102px;
+}
+
+.registro-1bc9d3f2c0b5 .root-0 {
+
+
+    display: flex;
+    white-space: break-spaces;
+    align-items: flex-start;
+}
+
+.registro-1bc9d3f2c0b5 .root-0-paragraph-set-0 {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: inherit;
+    min-width: 100%;
+    margin-right: 1px;
+    vertical-align: top;
+}
+
+.registro-1bc9d3f2c0b5 .root-0-paragraph-set-0-paragraph-0 {
+    font-size: 0;
+    line-height: 1.2;
+    margin: 0;
+    text-align: center;
+}
+
+.registro-1bc9d3f2c0b5 .root-0-paragraph-set-0-paragraph-0-text-0 {
+    color: rgba(0, 0, 0, 1);
+    text-transform: none;
+
+    line-break: auto;
+    overflow-wrap: initial;
+    white-space: break-spaces;
+    font-size: 48px;
+    text-rendering: geometricPrecision;
+    caret-color: rgba(0, 0, 0, 1);
+    text-decoration: none;
+    letter-spacing: 0px;
+    font-family: "sourcesanspro";
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* logo */
+.logo-1bc9d3f2c0b4 {
+    position: absolute;
+    left: 677px;
+    top: 290px;
+    height: 58px;
+}
+
+.logo-1bc9d3f2c0b4 .root-0 {
+
+
+    display: flex;
+    white-space: break-spaces;
+    align-items: flex-start;
+}
+
+.logo-1bc9d3f2c0b4 .root-0-paragraph-set-0 {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: inherit;
+
+    margin-right: 1px;
+    vertical-align: top;
+}
+
+.logo-1bc9d3f2c0b4 .root-0-paragraph-set-0-paragraph-0 {
+    font-size: 0;
+    line-height: 1.2;
+    margin: 0;
+    text-align: left;
+}
+
+.logo-1bc9d3f2c0b4 .root-0-paragraph-set-0-paragraph-0-text-0 {
+    color: rgba(255, 255, 255, 1);
+    text-transform: none;
+
+    line-break: auto;
+    overflow-wrap: initial;
+    white-space: pre;
+    font-size: 48px;
+    text-rendering: geometricPrecision;
+    caret-color: rgba(255, 255, 255, 1);
+    text-decoration: none;
+    letter-spacing: 0px;
+    font-family: "sourcesanspro";
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* 2025 talentos privacidad terminos */
+.c-2025-talen-1bc9b826a71d {
+    position: absolute;
+    left: 1287px;
+    top: 1030px;
+    width: 1656px;
+    height: 29px;
+}
+
+.c-2025-talen-1bc9b826a71d .root-0 {
+
+
+    display: flex;
+    white-space: break-spaces;
+    align-items: flex-start;
+}
+
+.c-2025-talen-1bc9b826a71d .root-0-paragraph-set-0 {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: inherit;
+    min-width: 100%;
+    margin-right: 1px;
+    vertical-align: top;
+}
+
+.c-2025-talen-1bc9b826a71d .root-0-paragraph-set-0-paragraph-0 {
+    font-size: 0;
+    line-height: 1.2;
+    margin: 0;
+    text-align: left;
+}
+
+.c-2025-talen-1bc9b826a71d .root-0-paragraph-set-0-paragraph-0-text-0 {
+    color: rgba(0, 0, 0, 1);
+    text-transform: none;
+
+    line-break: auto;
+    overflow-wrap: initial;
+    white-space: break-spaces;
+    font-size: 36px;
+    text-rendering: geometricPrecision;
+    caret-color: rgba(0, 0, 0, 1);
+    text-decoration: none;
+    letter-spacing: 0px;
+    font-family: "sourcesanspro";
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* Rectangle */
+.rectangle-1bc9b826a71c {
+    position: absolute;
+    left: 6px;
+    top: 1014px;
+    width: 1916px;
+    height: 62px;
+    background: #B1B2B5FF;
+}
+
+/* Logo */
+.logo-1bc9a4e8b884 {
+    position: absolute;
+    left: 52px;
+    top: 38px;
+    width: 50px;
+    height: 10px;
+}
+
+.logo-1bc9a4e8b884 .root-0 {
+
+
+    display: flex;
+    white-space: break-spaces;
+    align-items: flex-start;
+}
+
+.logo-1bc9a4e8b884 .root-0-paragraph-set-0 {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: inherit;
+    min-width: 100%;
+    margin-right: 1px;
+    vertical-align: top;
+}
+
+.logo-1bc9a4e8b884 .root-0-paragraph-set-0-paragraph-0 {
+    font-size: 0;
+    line-height: 1.2;
+    margin: 0;
+    text-align: left;
+}
+
+.logo-1bc9a4e8b884 .root-0-paragraph-set-0-paragraph-0-text-0 {
+    color: rgba(255, 255, 255, 1);
+    text-transform: none;
+
+    line-break: auto;
+    overflow-wrap: initial;
+    white-space: break-spaces;
+    font-size: 48px;
+    text-rendering: geometricPrecision;
+    caret-color: rgba(255, 255, 255, 1);
+    text-decoration: none;
+    letter-spacing: 0px;
+    font-family: "sourcesanspro";
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* BUSCAR */
+.b-u-s-c-a-r-1bc9a4e8b883 {
+    position: absolute;
+    left: 1640px;
+    top: 34px;
+    width: 56px;
+    height: 3px;
+}
+
+.b-u-s-c-a-r-1bc9a4e8b883 .root-0 {
+
+
+    display: flex;
+    white-space: break-spaces;
+    align-items: flex-start;
+}
+
+.b-u-s-c-a-r-1bc9a4e8b883 .root-0-paragraph-set-0 {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: inherit;
+    min-width: 100%;
+    margin-right: 1px;
+    vertical-align: top;
+}
+
+.b-u-s-c-a-r-1bc9a4e8b883 .root-0-paragraph-set-0-paragraph-0 {
+    font-size: 0;
+    line-height: 1.2;
+    margin: 0;
+    text-align: left;
+}
+
+.b-u-s-c-a-r-1bc9a4e8b883 .root-0-paragraph-set-0-paragraph-0-text-0 {
+    color: rgba(0, 0, 0, 1);
+    text-transform: none;
+
+    line-break: auto;
+    overflow-wrap: initial;
+    white-space: break-spaces;
+    font-size: 48px;
+    text-rendering: geometricPrecision;
+    caret-color: rgba(0, 0, 0, 1);
+    text-decoration: none;
+    letter-spacing: 0px;
+    font-family: "sourcesanspro";
+    font-style: normal;
+    font-weight: 700;
+}
+
+/* btnBuscar */
+.btn-buscar-1bc9a4e8b882 {
+    position: absolute;
+    left: 1594px;
+    top: 23px;
+    width: 265px;
+    height: 70px;
+    background: #e3bb21FF;
+}
+
+/* Rectangle */
+.rectangle-1bc9a4e8b881 {
+    position: absolute;
+    left: 6px;
+    top: 0px;
+    width: 219px;
+    height: 119px;
+    background: #0441f7FF;
+}
+
+/* Rectangle */
+.rectangle-1bc9a4e8b880 {
+    position: absolute;
+    left: 261px;
+    top: 23px;
+    width: 1277px;
+    height: 70px;
+    background: #ffffffFF;
+    border: 2px solid #000000FF;
+    border-start-start-radius: 5px;
+    border-start-end-radius: 5px;
+    border-end-start-radius: 5px;
+    border-end-end-radius: 5px;
+}
+
+/* Rectangle */
+.rectangle-1bc9a4e8b87f {
+    position: absolute;
+    left: 0px;
+    top: 1px;
+    width: 1916px;
+    height: 118px;
+    background: #B1B2B5FF;
+}
+
+/* Campo_password */
+.campopass-1bc9755d6a8e {
+    position: absolute;
+    left: 714px;
+    top: 69px;
+    width: 487px;
+    height: 387px;
+    background: #0441f7FF;
+    border: 4px solid #0441f7FF;
+    border-start-start-radius: 5px;
+    border-start-end-radius: 5px;
+    border-end-start-radius: 5px;
+    border-end-end-radius: 5px;
+    display: none;
+}
